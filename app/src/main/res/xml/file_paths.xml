@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Internal storage for exported conversations -->
+    <files-path
+        name="conversations"
+        path="exports/" />
+
+    <!-- Cache directory for temporary files -->
+    <cache-path
+        name="temp"
+        path="/" />
+</paths>

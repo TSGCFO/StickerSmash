@@ -1,0 +1,124 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+.gradle/
+build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# IntelliJ IDEA
+*.iml
+.idea/
+*.ipr
+*.iws
+.idea_modules/
+
+# Android Studio
+.navigation/
+captures/
+output.json
+.cxx/
+*.jks
+*.keystore
+
+# NDK
+obj/
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+
+# Kotlin
+*.kt.swp
+*.kts.swp
+
+# Secrets and API Keys
+secrets.properties
+*.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Android Profiling
+*.hprof
+
+# Signing files
+*.jks
+*.keystore
+
+# Proguard
+/app/proguard/
+proguard/
+
+# Room schema export
+/app/schemas/*.json
+
+# External native build folder generated in Android Studio 2.2 and later
+.externalNativeBuild
+
+# Google Services
+google-services.json
+
+# Freeline
+freeline.py
+freeline/
+freeline_project_description.json
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/readme.md
+
+# Version control
+*.orig
+
+# Android Lint
+lint/intermediates/
+lint/generated/
+lint/outputs/
+lint/tmp/
+lint-results*
+
+# Miscellaneous
+*.swp
+*~
+.#*
+*#
+
+# Cache
+.cache/
+
+# User-specific configurations
+.project
+.classpath
+.settings/

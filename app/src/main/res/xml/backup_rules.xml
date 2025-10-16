@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude secure credentials from backup -->
+    <exclude domain="sharedpref" path="encrypted_prefs.xml" />
+    <exclude domain="database" path="ai_assistant.db" />
+    <exclude domain="database" path="ai_assistant.db-shm" />
+    <exclude domain="database" path="ai_assistant.db-wal" />
+</full-backup-content>

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash",
+      "WebFetch(domain:platform.openai.com)",
+      "mcp__MCP_DOCKER__firecrawl_search"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

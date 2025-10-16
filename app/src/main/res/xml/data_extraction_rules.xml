@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Exclude secure credentials from cloud backup -->
+        <exclude domain="sharedpref" path="encrypted_prefs.xml" />
+        <exclude domain="database" path="ai_assistant.db" />
+        <exclude domain="database" path="ai_assistant.db-shm" />
+        <exclude domain="database" path="ai_assistant.db-wal" />
+    </cloud-backup>
+</data-extraction-rules>
