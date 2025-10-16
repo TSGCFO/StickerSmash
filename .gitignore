@@ -66,6 +66,7 @@ secrets.properties
 
 # Logs
 *.log
+logs/
 
 # Android Profiling
 *.hprof
